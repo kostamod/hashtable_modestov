@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\vs\\modestov.hashtablw\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0B4818A9-5030-4F5F-A6BA-D75E7B889B4A}|modestov.hashtablw\\modestov.hashtablw.csproj|d:\\vs\\modestov.hashtablw\\modestov.hashtablw\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B4818A9-5030-4F5F-A6BA-D75E7B889B4A}|modestov.hashtablw\\modestov.hashtablw.csproj|solutionrelative:modestov.hashtablw\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\vs\\modestov.hashtablw\\modestov.hashtablw\\Program.cs",
+              "RelativeDocumentMoniker": "modestov.hashtablw\\Program.cs",
+              "ToolTip": "D:\\vs\\modestov.hashtablw\\modestov.hashtablw\\Program.cs",
+              "RelativeToolTip": "modestov.hashtablw\\Program.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAgwF0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T12:00:37.23Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

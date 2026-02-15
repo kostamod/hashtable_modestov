@@ -1,0 +1,14 @@
+D:\vs\modestov.hashtablw\modestov.hashtablw\bin\Debug\net10.0\modestov.hashtablw.exe
+D:\vs\modestov.hashtablw\modestov.hashtablw\bin\Debug\net10.0\modestov.hashtablw.deps.json
+D:\vs\modestov.hashtablw\modestov.hashtablw\bin\Debug\net10.0\modestov.hashtablw.runtimeconfig.json
+D:\vs\modestov.hashtablw\modestov.hashtablw\bin\Debug\net10.0\modestov.hashtablw.dll
+D:\vs\modestov.hashtablw\modestov.hashtablw\bin\Debug\net10.0\modestov.hashtablw.pdb
+D:\vs\modestov.hashtablw\modestov.hashtablw\obj\Debug\net10.0\modestov.hashtablw.GeneratedMSBuildEditorConfig.editorconfig
+D:\vs\modestov.hashtablw\modestov.hashtablw\obj\Debug\net10.0\modestov.hashtablw.AssemblyInfoInputs.cache
+D:\vs\modestov.hashtablw\modestov.hashtablw\obj\Debug\net10.0\modestov.hashtablw.AssemblyInfo.cs
+D:\vs\modestov.hashtablw\modestov.hashtablw\obj\Debug\net10.0\modestov.hashtablw.csproj.CoreCompileInputs.cache
+D:\vs\modestov.hashtablw\modestov.hashtablw\obj\Debug\net10.0\modestov.hashtablw.dll
+D:\vs\modestov.hashtablw\modestov.hashtablw\obj\Debug\net10.0\refint\modestov.hashtablw.dll
+D:\vs\modestov.hashtablw\modestov.hashtablw\obj\Debug\net10.0\modestov.hashtablw.pdb
+D:\vs\modestov.hashtablw\modestov.hashtablw\obj\Debug\net10.0\modestov.hashtablw.genruntimeconfig.cache
+D:\vs\modestov.hashtablw\modestov.hashtablw\obj\Debug\net10.0\ref\modestov.hashtablw.dll
